@@ -40,4 +40,5 @@ void main() {
     // variable uses a data type with decimal parts).
     double degrees = 360;
     System.out.println(degrees);
+
 }
