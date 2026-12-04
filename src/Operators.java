@@ -42,16 +42,20 @@ void main() {
     // from 0 to 360, using an arithmetic operator, and store this value in a
     // variable `normalizedAngle`. Then print the value of `normalizedAngle`.
     int rawEncoderDegrees = 560;
+    int normalizedAngle = rawEncoderDegrees - 360;
+    System.out.println(normalizedAngle);
 
 
     // Using only the increment operator, add 1 to the `timer` variable below.
     // Then print the value of `timer`.
     int timer = 1000;
+    System.out.println(timer + 1);
 
 
     // Using only the decrement operator, subtract 1 from the `secondsLeftInMatch`
     // variable below. Then print the value of `secondsLeftInMatch`.
     int secondsLeftInMatch = 85;
+    System.out.println(secondsLeftInMatch - 1);
 
 
     // Print the sum, difference, product, and quotient of the two variables
@@ -59,8 +63,10 @@ void main() {
     // recalling the earlier explanation about how Java handles division of integers.
     int num1 = 15;
     int num2 = 2;
-
-
+    System.out.println(num1 + num2);
+    System.out.println(num1 - num2);
+    System.out.println(num1 * num2);
+    System.out.println(num1 / num2);
     // Create a variable `avg` of type `double`, and assign to it the average
     // of the values 2, 5, and 4. Then print the value of `avg`.
     // HINT: How can you ensure the result is not improperly rounded?
